@@ -1,0 +1,22 @@
+{
+  "name": "toolshop",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:staging-api": "cross-env TEST_ENV=staging npx playwright test --project=api",
+    "test:staging-regression": "cross-env TEST_ENV=staging npx playwright test --grep \"@regression\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "cross-env": "^10.1.0",
+    "dotenv": "^18.0.10"
+  }
+}
